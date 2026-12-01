@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI Creative Design &amp; Digital Content Production</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500&display=swap">
+<style>
+:root{--bg:#F3EFEA;--ink:#241812;--mute:#6B5A50;--line:#D8CEC4;--accent:#0E7C86;--slot:#E7DFD6;--on-accent:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1D130E;--ink:#F1E8DF;--mute:#B5A396;--line:#3D2B21;--accent:#4CC9D2;--slot:#2A1C15;--on-accent:#10201F}}
+:root[data-theme="dark"]{--bg:#1D130E;--ink:#F1E8DF;--mute:#B5A396;--line:#3D2B21;--accent:#4CC9D2;--slot:#2A1C15;--on-accent:#10201F}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;line-height:1.08;margin:0}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:44px;align-items:end;padding:48px 0 56px}
+.photo{border-radius:6px;overflow:hidden;aspect-ratio:4/5;background:var(--slot)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 35%;display:block}
+.hero h1{font-size:clamp(38px,6.4vw,76px);font-weight:800;letter-spacing:-.025em}
+.role{color:var(--mute);margin:18px 0 0;max-width:34em}
+.intro{margin:22px 0 0;max-width:36em}
+.cta{display:inline-block;margin-top:28px;padding:13px 22px;background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:500;border-radius:4px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,4vw,42px);font-weight:700;letter-spacing:-.02em;margin-bottom:10px}
+.lead{color:var(--mute);margin:0 0 30px;max-width:38em}
+.svc{list-style:none;margin:0;padding:0}
+.svc li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:8px 40px;padding:20px 0;border-top:1px solid var(--line)}
+.svc li:last-child{border-bottom:1px solid var(--line)}
+.svc h3{font-size:21px;font-weight:700}
+.svc p{margin:0;color:var(--mute)}
+.reel{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px}
+.vid{aspect-ratio:9/16;background:#000;border-radius:6px;overflow:hidden}
+.vid video{width:100%;height:100%;object-fit:contain;display:block}
+.slot{margin:0}
+.frame{aspect-ratio:16/9;background:var(--slot);border:1.5px dashed var(--line);border-radius:6px;display:grid;place-items:center;color:var(--mute);text-align:center;padding:12px}
+.frame svg{width:44px;height:44px;fill:none;stroke:var(--accent);stroke-width:2}
+.frame span{display:block;font-size:14px;margin-top:6px}
+.slot figcaption{margin-top:10px;font-weight:500}
+.slot figcaption small{display:block;font-weight:400;color:var(--mute)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.tools li{border:1px solid var(--line);padding:9px 16px;border-radius:999px}
+.title-line{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:700;font-size:clamp(20px,3vw,28px);max-width:26em}
+footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--mute)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;gap:28px;padding-top:28px}.photo{max-width:380px}.svc li{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="hero">
+  <div class="photo"><img src="images/profile.jpg" alt="Portrait of the creator holding a Sony camera to one eye"></div>
+  <div>
+    <h1>Geo Concepts</h1>
+    <p class="title-line" style="margin-top:16px">AI Visual Designer, AI Animator, Prompt Engineer and Digital Content Producer</p>
+    <p class="intro">I specialise in AI-powered creative design, visual production and digital content development. I help individuals and businesses turn ideas into high-quality visual experiences.</p>
+    <a class="cta" href="#contact">Start a project</a>
+  </div>
+</header>
+
+<section id="services">
+  <h2>Core services</h2>
+  <p class="lead">From a single enhanced photo to a full commercial, here is what I can make for you.</p>
+  <ul class="svc">
+    <li><h3>AI photo enhancement and editing</h3><p>Improving image quality, facial details, lighting, backgrounds, sharpness and overall appearance.</p></li>
+    <li><h3>AI image generation and visual design</h3><p>Creating realistic images, portraits, product visuals, character designs, illustrations and customised digital artwork.</p></li>
+    <li><h3>AI animation and character development</h3><p>Creating animated characters, stickman animations, storytelling scenes, motion-based visuals and AI-generated animated content.</p></li>
+    <li><h3>AI video production</h3><p>Producing cinematic videos, realistic scenes and professional visual content using Google Flow.</p></li>
+    <li><h3>AI commercial and advertisement creation</h3><p>Developing promotional videos, product advertisements, brand campaigns and business commercials.</p></li>
+    <li><h3>AI prompt engineering and creative guidance</h3><p>Writing, structuring and optimising AI prompts to get specific results in image generation, animation and video production.</p></li>
+    <li><h3>Creative direction and story development</h3><p>Turning ideas into structured concepts, scripts, scenes and complete visual productions.</p></li>
+  </ul>
+</section>
+
+<section id="work">
+  <h2>Featured work</h2>
+  <p class="lead">A selection of videos I have made. Press play on any video to watch.</p>
+  <div class="reel">
+    <figure class="slot"><div class="vid"><video controls playsinline preload="metadata" src="videos/v1.mp4#t=0.1"></video></div><figcaption>Video 1<small>AI video production</small></figcaption></figure>
+    <figure class="slot"><div class="vid"><video controls playsinline preload="metadata" src="videos/v2.mp4#t=0.1"></video></div><figcaption>Video 2<small>AI video production</small></figcaption></figure>
+    <figure class="slot"><div class="vid"><video controls playsinline preload="metadata" src="videos/v3.mp4#t=0.1"></video></div><figcaption>Video 3<small>AI video production</small></figcaption></figure>
+    <figure class="slot"><div class="vid"><video controls playsinline preload="metadata" src="videos/v4.mp4#t=0.1"></video></div><figcaption>Video 4<small>AI video production</small></figcaption></figure>
+  </div>
+</section>
+
+<section id="tools">
+  <h2>Tools and platforms</h2>
+  <ul class="tools">
+    <li>Google Flow for AI video generation and animation</li>
+    <li>CapCut for video editing and post-production</li>
+    <li>AI image-generation and enhancement platforms</li>
+  </ul>
+  <p style="margin:28px 0 0;max-width:38em">I help individuals, businesses and brands transform ideas into professional digital content through AI technology. From prompt development and image creation to animation, video production and visual enhancement, I focus on creativity, realism and quality.</p>
+</section>
+
+<section id="contact">
+  <h2>Let’s work together</h2>
+  <p class="lead">Tell me what you want to create. Message me on WhatsApp or send an email.</p>
+  <p>WhatsApp: <a href="https://wa.me/2349112092822"><strong>09112092822</strong></a><br>Email: <a href="mailto:georgegideon2004@gmail.com"><strong>georgegideon2004@gmail.com</strong></a></p>
+</section>
+</main>
+<footer><div class="wrap">© 2026 Geo Concepts. AI Visual Designer and Digital Content Producer.</div></footer>
+</body>
+</html>
